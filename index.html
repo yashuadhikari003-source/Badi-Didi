@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Sister’s Day Preksha Didi 💖</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ffd6e8, #e0c3fc);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Quicksand', sans-serif;
+            overflow: hidden;
+        }
+
+        .card {
+            background: #fffafc;
+            padding: 50px 40px;
+            max-width: 750px;
+            text-align: center;
+            border-radius: 35px;
+            box-shadow: 0 25px 50px rgba(255, 105, 180, 0.3);
+            animation: popIn 1s ease;
+            position: relative;
+        }
+
+        @keyframes popIn {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 3em;
+            color: #ff5fa2;
+        }
+
+        h2 {
+            color: #c77dff;
+        }
+
+        p {
+            font-size: 1.15em;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .drama {
+            background: #ffe0f0;
+            padding: 12px 18px;
+            border-radius: 20px;
+            margin: 20px 0;
+            font-weight: 600;
+            color: #ff4d8d;
+        }
+
+        .buttons {
+            margin-top: 25px;
+            position: relative;
+            height: 120px;
+        }
+
+        button {
+            border: none;
+            padding: 14px 26px;
+            font-size: 1em;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: 'Quicksand', sans-serif;
+            transition: transform 0.2s ease;
+            position: absolute;
+        }
+
+        .hug {
+            background: linear-gradient(135deg, #ff9ad5, #ff5fa2);
+            color: white;
+            left: 50%;
+            transform: translateX(-50%);
+            bottom: 0;
+        }
+
+        .runaway {
+            background: linear-gradient(135deg, #c77dff, #9d4edd);
+            color: white;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-style: italic;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 🎶 Music -->
+    <audio id="bg-music" loop>
+        <source src="soft-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="card">
+        <h1>Happy Sister’s Day</h1>
+        <h2>Preksha didi 💕</h2>
+
+        <p>
+            My forever bodyguard, life advisor,
+            and full-time drama queen 👑
+        </p>
+
+        <div class="drama">
+            Overprotective ✔️ Dramatic ✔️ Perfect ✔️
+        </div>
+
+        <p>
+            Try clicking the button below 😌👇
+        </p>
+
+        <div class="buttons">
+            <button class="runaway" id="runawayBtn">
+                😏 Catch me if you can
+            </button>
+
+            <button class="hug" onclick="hug()">
+                🤗 Hug me didi
+            </button>
+        </div>
+
+        <div class="footer">
+            From your forever annoying sibling 💗
+        </div>
+    </div>
+
+    <script>
+        // 🎀 music fade-in
+        const music = document.getElementById("bg-music");
+        music.volume = 0;
+        music.play();
+
+        let vol = 0;
+        const fade = setInterval(() => {
+            if (vol < 0.5) {
+                vol += 0.01;
+                music.volume = vol;
+            } else {
+                clearInterval(fade);
+            }
+        }, 120);
+
+        function hug() {
+            alert("🤗 Big warm hug for the best didi ever 💖");
+        }
+
+        // 😆 Runaway button logic
+        const runawayBtn = document.getElementById("runawayBtn");
+
+        runawayBtn.addEventListener("mouseover", () => {
+            const x = Math.random() * 200 - 100;
+            const y = Math.random() * 100 - 50;
+            runawayBtn.style.transform = `translate(${x}px, ${y}px)`;
+        });
+    </script>
+
+</body>
+  </html>
